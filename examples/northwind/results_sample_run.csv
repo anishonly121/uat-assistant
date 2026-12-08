@@ -1,0 +1,16 @@
+StepID,Feature,Status,Message,DurationSeconds,RunDate,Build
+NW13,Filter: max price,Fail,"Text did not match for getByText(/propert(y|ies) found|No properties match/). Expected: ""3 properties found"". Received: ""2 properties found"".",5.7,08/12/2026,1.1.0
+NW20,Filter: clear filters,Fail,"Checkbox state was wrong for getByLabel('Pool', { exact: true }). Expected: not checked. Received: checked.",5.8,08/12/2026,1.1.0
+NW27,Booking,Fail,"Text did not match for getByText(/^Total: /). Expected: ""Total: S$1,110"". Received: ""Total: S$555"".",5.9,08/12/2026,1.1.0
+NW01,Login and one-time code,Pass,,0.8,08/12/2026,1.0.0
+NW06,Logout,Pass,,0.5,08/12/2026,1.0.0
+NW10,Search,Pass,,0.6,08/12/2026,1.0.0
+NW25,Property details,Pass,,0.5,08/12/2026,1.0.0
+NW26,Booking,Pass,,0.8,08/12/2026,1.0.0
+NW32,My bookings,Pass,,0.7,08/12/2026,1.0.0
+NW01,Login and one-time code,Pass,,0.7,08/12/2026,1.1.0
+NW06,Logout,Pass,,0.5,08/12/2026,1.1.0
+NW10,Search,Pass,,0.6,08/12/2026,1.1.0
+NW25,Property details,Pass,,0.6,08/12/2026,1.1.0
+NW26,Booking,Pass,,0.7,08/12/2026,1.1.0
+NW32,My bookings,Pass,,0.8,08/12/2026,1.1.0

@@ -1,0 +1,34 @@
+{
+  "_about": "Correct answers for the Northwind Stays 1.1.0 example, taken from ANSWER_KEY.md in github.com/anishonly121/northwind-stays. Used by `uat eval`.",
+  "release_notes": "RELEASE_NOTES_1.1.0.md",
+  "core_sheet": "Northwind_Tests_Build_1.1.0.xlsx",
+  "new_rows_sheet": "Northwind_NewFeature_Rows_1.1.0.xlsx",
+  "results": "results_sample_run.csv",
+  "manual_run": "Manual_Run_Build_1.1.0.xlsx",
+  "coverage_core_only": {
+    "REQ-01": "not covered",
+    "REQ-02": "not covered",
+    "REQ-03": "not covered",
+    "REQ-04": "not covered",
+    "REQ-05": "not covered",
+    "REQ-06": "not covered",
+    "REQ-07": "not covered",
+    "REQ-08": "needs a decision"
+  },
+  "coverage_with_new_rows": {
+    "REQ-01": {"status": "covered", "test": "NW35"},
+    "REQ-02": {"status": "covered", "test": "NW35"},
+    "REQ-03": {"status": "partly covered", "test": "NW38"},
+    "REQ-04": {"status": "covered", "test": "NW38"},
+    "REQ-05": {"status": "covered", "test": "NW36"},
+    "REQ-06": {"status": "covered", "test": "NW37"},
+    "REQ-07": {"status": "covered", "test": "NW36"},
+    "REQ-08": "needs a decision"
+  },
+  "failing_rows": {
+    "1.1.0": ["NW13", "NW20", "NW27"],
+    "1.0.0": []
+  },
+  "manual_ready": ["NW13"],
+  "manual_needs_info": ["NW20", "NW27"]
+}
